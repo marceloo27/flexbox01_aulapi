@@ -37,28 +37,24 @@ h1 {
   
    
 }
-.esquerda{
-    display: flex;
-    justify-content: flex-start;
-}
-.centro{
-    display: flex;
-    justify-content: center;
-}
-.direita{
-    display: flex;
-    justify-content: flex-end;
-}
+
 .cor1 {
     background-color: #ED145B;
+    order: 1;
+    align-self: flex-start;
 }
 
 .cor2 {
     background-color: #63B1BC;
+    order: 3;
+    align-self: flex-end;
+    
 }
 
 .cor3 {
     background-color: #EFB661;
+    order: 2;
+    align-self: center;
 }
 
 .instrucoes {
@@ -78,3 +74,4 @@ h1 {
 img {
     width: 20%;
 }
+
